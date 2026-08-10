@@ -4,6 +4,6 @@ find_package(mo2-cmake CONFIG REQUIRED)
 find_package(mo2-uibase CONFIG REQUIRED)
 
 add_library(preview_base SHARED previewbase.cpp previewbase.h)
-mo2_configure_plugin(preview_base NO_SOURCES WARNINGS 4)
+mo2_configure_plugin(preview_base NO_SOURCES WARNINGS 4 WERROR ON)
 target_link_libraries(preview_base PRIVATE mo2::uibase)
 mo2_install_plugin(preview_base)
